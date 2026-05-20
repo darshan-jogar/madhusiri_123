@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="default_web_client_id" translatable="false">129998564182-116dcu1kf3ghu96cgn9do2m5o1jj6jpm.apps.googleusercontent.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">129998564182</string>
+    <string name="google_api_key" translatable="false">AIzaSyD0V_t5T_gK5iVDg4yNlmUcxBf7mtOZk7U</string>
+    <string name="google_app_id" translatable="false">1:129998564182:android:04393d93e348ff23ce84f7</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyD0V_t5T_gK5iVDg4yNlmUcxBf7mtOZk7U</string>
+    <string name="google_storage_bucket" translatable="false">madhusiri-app.firebasestorage.app</string>
+    <string name="project_id" translatable="false">madhusiri-app</string>
+</resources>

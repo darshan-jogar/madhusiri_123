@@ -1,0 +1,66 @@
+[
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-mergeDebugResources-55:\\layout\\activity_splash.xml",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-mergeDebugResources-55:\\layout\\fragment_alerts.xml",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\layout\\fragment_alerts.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-mergeDebugResources-55:\\layout\\fragment_map.xml",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\layout\\fragment_map.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-mergeDebugResources-55:\\layout\\sheet_add_health_log.xml",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\layout\\sheet_add_health_log.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-mergeDebugResources-55:\\layout\\fragment_health.xml",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\layout\\fragment_health.xml"
+    },
+    {
+        "merged": "com.madhusiri.app-mergeDebugResources-55:/layout/fragment_home.xml",
+        "source": "com.madhusiri.app-main-58:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-mergeDebugResources-55:\\layout\\item_alert.xml",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\layout\\item_alert.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-mergeDebugResources-55:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-mergeDebugResources-55:\\layout\\item_tip.xml",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\layout\\item_tip.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-mergeDebugResources-55:\\layout\\fragment_tips.xml",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\layout\\fragment_tips.xml"
+    },
+    {
+        "merged": "com.madhusiri.app-mergeDebugResources-55:/layout/fragment_health.xml",
+        "source": "com.madhusiri.app-main-58:/layout/fragment_health.xml"
+    },
+    {
+        "merged": "com.madhusiri.app-mergeDebugResources-55:/layout/fragment_tips.xml",
+        "source": "com.madhusiri.app-main-58:/layout/fragment_tips.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-mergeDebugResources-55:\\layout\\activity_auth.xml",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\layout\\activity_auth.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-mergeDebugResources-55:\\layout\\item_health_log.xml",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\layout\\item_health_log.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-mergeDebugResources-55:\\layout\\fragment_home.xml",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-mergeDebugResources-55:\\layout\\sheet_add_hive.xml",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\layout\\sheet_add_hive.xml"
+    }
+]

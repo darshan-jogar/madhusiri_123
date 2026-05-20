@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ಮಧು ಸಿರಿ</string>
+    <string name="app_tagline">ತುಂಬಿ-ರೈತ ಸಾಮರಸ್ಯ</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">ಮನೆ</string>
+    <string name="nav_map">ನಕ್ಷೆ</string>
+    <string name="nav_alerts">ಎಚ್ಚರಿಕೆ</string>
+    <string name="nav_health">ಆರೋಗ್ಯ</string>
+    <string name="nav_tips">ಸಲಹೆ</string>
+
+    <!-- Home Screen -->
+    <string name="welcome_beekeeper">ಸ್ವಾಗತ, ತುಂಬಿ ಪಾಲಕ!</string>
+    <string name="welcome_farmer">ಸ್ವಾಗತ, ರೈತ!</string>
+    <string name="spray_alert_title">ಕೀಟನಾಶಕ ಎಚ್ಚರಿಕೆ</string>
+    <string name="spray_now">ಇಂದು ಸಿಂಪಡಿಸುತ್ತೇನೆ</string>
+    <string name="close_hives">ಗೂಡು ಮುಚ್ಚಿ (4 ಗಂಟೆ)</string>
+    <string name="active_hives">ಸಕ್ರಿಯ ಗೂಡುಗಳು</string>
+    <string name="nearby_alerts">ಹತ್ತಿರದ ಎಚ್ಚರಿಕೆಗಳು</string>
+    <string name="safe_to_forage">ಮೇಯಲು ಸುರಕ್ಷಿತ</string>
+    <string name="foraging_hours">ಮೇಯುವ ಸಮಯ: 6AM - 6PM</string>
+    <string name="language_toggle">English</string>
+    <string name="greeting_placeholder">ನಮಸ್ಕಾರ!</string>
+    <string name="greeting_user">ನಮಸ್ಕಾರ, %1$s!</string>
+    <string name="village_placeholder">📍 ಹಳ್ಳಿ</string>
+    <string name="location_with_pin">📍 %1$s</string>
+    <string name="good_morning">ಶುಭೋದಯ 🌅</string>
+    <string name="good_afternoon">ಶುಭ ಮಧ್ಯಾಹ್ನ ☀️</string>
+    <string name="good_evening">ಶುಭ ಸಂಜೆ 🌇</string>
+    <string name="good_night">ಶುಭ ರಾತ್ರಿ 🌙</string>
+    <string name="user_type_beekeeper">ತುಂಬಿ ಪಾಲಕ</string>
+    <string name="user_type_farmer">ರೈತ</string>
+    <string name="view_alerts">ಎಚ್ಚರಿಕೆ ನೋಡಿ</string>
+    <string name="spray_alert">ಸಿಂಪಡಣೆ ಎಚ್ಚರಿಕೆ</string>
+    <string name="foraging_safe_with_icon">✅ ಮೇಯಲು ಸುರಕ್ಷಿತ</string>
+    <string name="spray_active_with_icon">⚠️ ಸಿಂಪಡಣೆ ಸಕ್ರಿಯ</string>
+    <string name="pesticide_spray_alert_title">ಕೀಟನಾಶಕ ಸಿಂಪಡಣೆ ಎಚ್ಚರಿಕೆ!</string>
+    <string name="farmer_placeholder">ರೈತ ರಾಮಣ್ಣ</string>
+    <string name="village_sample">ಕೊಣ್ಣೂರು</string>
+    <string name="info_unavailable">ಮಾಹಿತಿ ಇಲ್ಲ</string>
+    <string name="pesticide">ಕೀಟನಾಶಕ</string>
+    <string name="pesticide_value">ಕೀಟನಾಶಕ: %1$s</string>
+    <string name="pesticide_sample">ಕೀಟನಾಶಕ: Chlorpyrifos</string>
+    <string name="close_hive_4_hours">4 ಗಂಟೆ ಗೂಡು ಮುಚ್ಚಿಡಿ</string>
+    <string name="close_hive_now">🐝 ಈಗಲೇ ಗೂಡು ಮುಚ್ಚಿ</string>
+    <string name="no_nearby_spray">ಹತ್ತಿರ ಯಾವುದೇ ಸಿಂಪಡಣೆ ಇಲ್ಲ</string>
+    <string name="safe_chip">✓ ಸುರಕ್ಷಿತ</string>
+    <string name="status_overview">ಸ್ಥಿತಿ ವಿಹಂಗಮ</string>
+    <string name="active_hive">ಸಕ್ರಿಯ ಗೂಡು</string>
+    <string name="alerts">ಎಚ್ಚರಿಕೆಗಳು</string>
+    <string name="closed_hive">ಮುಚ್ಚಿದ ಗೂಡು</string>
+    <string name="quick_actions">ತ್ವರಿತ ಕ್ರಮಗಳು</string>
+    <string name="view_map_with_icon">🗺️ ನಕ್ಷೆ ನೋಡಿ</string>
+    <string name="tips_with_icon">💡 ಸಲಹೆಗಳು</string>
+    <string name="farmer_quick_actions">ರೈತ ತ್ವರಿತ ಕ್ರಮಗಳು</string>
+    <string name="send_spray_alert_today">🚨 ಇಂದು ಸಿಂಪಡಿಸುತ್ತೇನೆ - ಎಚ್ಚರಿಕೆ ಕಳುಹಿಸಿ</string>
+    <string name="bee_impact">ತುಂಬಿಗಳು ನಿಮ್ಮ ಬೆಳೆಯ ಇಳುವರಿ 20-30% ಹೆಚ್ಚಿಸುತ್ತವೆ</string>
+    <string name="close_hive_question">ಗೂಡು ಮುಚ್ಚಲೇ?</string>
+    <string name="close_hive_message">4 ಗಂಟೆ ಗೂಡು ಮುಚ್ಚಿ ತುಂಬಿಗಳನ್ನು ರಕ್ಷಿಸಿ</string>
+    <string name="yes_close">ಹೌದು, ಮುಚ್ಚಿ</string>
+    <string name="hives_closed_success">%1$d ಗೂಡುಗಳನ್ನು 4 ಗಂಟೆ ಮುಚ್ಚಲಾಗಿದೆ! 🐝</string>
+    <string name="no_hives_found">ನಿಮ್ಮ ಗೂಡುಗಳು ಸಿಗಲಿಲ್ಲ. ಮೊದಲು ನಕ್ಷೆಯಲ್ಲಿ ಗೂಡು ಸೇರಿಸಿ.</string>
+    <string name="close_hive_failed">ಗೂಡು ಮುಚ್ಚಲಿಲ್ಲ: %1$s</string>
+    <string name="spray_alert_with_icon">🚨 ಸಿಂಪಡಣೆ ಎಚ್ಚರಿಕೆ</string>
+    <string name="pesticide_spray_alerts">ಕೀಟನಾಶಕ ಸಿಂಪಡಣೆ ಎಚ್ಚರಿಕೆಗಳು</string>
+    <string name="notification_body">%1$s • %2$s • ಗೂಡು ಮುಚ್ಚಿ</string>
+    <string name="logout">ಲಾಗ್ ಔಟ್</string>
+    <string name="logout_message">ನಿಮ್ಮ ಖಾತೆಯಿಂದ ಹೊರಬರಬೇಕೇ?</string>
+    <string name="which_pesticide">ಯಾವ ಕೀಟನಾಶಕ ಬಳಸುತ್ತಿದ್ದೀರಿ?</string>
+    <string name="pesticide_name">ಕೀಟನಾಶಕದ ಹೆಸರು</string>
+    <string name="add_pesticide">ಕೀಟನಾಶಕ ಸೇರಿಸಿ</string>
+    <string name="send_alert">ಎಚ್ಚರಿಕೆ ಕಳುಹಿಸಿ</string>
+    <string name="enter_pesticide_name">ಕೀಟನಾಶಕದ ಹೆಸರು ನಮೂದಿಸಿ</string>
+    <string name="login_first">ಮೊದಲು ಲಾಗಿನ್ ಮಾಡಿ</string>
+    <string name="farmer_info_missing">ರೈತರ ಮಾಹಿತಿ ಸಿಗಲಿಲ್ಲ</string>
+    <string name="location_missing">ಸ್ಥಳ ಸಿಗಲಿಲ್ಲ. Location permission ಆನ್ ಮಾಡಿ ಅಥವಾ ಹಳ್ಳಿಯ ಹೆಸರು ಪರಿಶೀಲಿಸಿ.</string>
+    <string name="alert_sent_with_pesticide">✅ %1$s ಎಚ್ಚರಿಕೆ ಕಳುಹಿಸಲಾಗಿದೆ!</string>
+    <string name="alert_send_failed">ಎಚ್ಚರಿಕೆ ಕಳುಹಿಸಲಿಲ್ಲ: %1$s</string>
+    <string name="selected_place">ಆಯ್ದ ಸ್ಥಳ</string>
+    <string name="legend">ಸಂಕೇತ</string>
+    <string name="my_hive_legend">ನನ್ನ ಗೂಡು</string>
+    <string name="other_hive_legend">ಇತರ ಗೂಡು</string>
+    <string name="spray_risk_legend">ಸಿಂಪಡಣೆ ಅಪಾಯ</string>
+    <string name="spray_alerts_with_icon">🚨 ಸಿಂಪಡಣೆ ಎಚ್ಚರಿಕೆಗಳು</string>
+    <string name="nearby_spray_alerts_desc">ಹತ್ತಿರದ ಸಿಂಪಡಣೆ ಎಚ್ಚರಿಕೆಗಳು ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆ</string>
+    <string name="no_alerts">ಯಾವುದೇ ಎಚ್ಚರಿಕೆ ಇಲ್ಲ!</string>
+    <string name="bees_safe_forage">ತುಂಬಿಗಳು ಸುರಕ್ಷಿತವಾಗಿ ಮೇಯುತ್ತಿವೆ 🌸</string>
+    <string name="farmer_name_sample">ರಾಮಣ್ಣ</string>
+    <string name="village_with_pin_sample">📍 ಕೊಣ್ಣೂರು</string>
+    <string name="pesticide_chip_sample">☠️ Chlorpyrifos</string>
+    <string name="no_alerts_count">ಯಾವುದೇ ಎಚ್ಚರಿಕೆ ಇಲ್ಲ</string>
+    <plurals name="active_alerts_count">
+        <item quantity="one">%1$d ಸಕ್ರಿಯ ಎಚ್ಚರಿಕೆ</item>
+        <item quantity="other">%1$d ಸಕ್ರಿಯ ಎಚ್ಚರಿಕೆಗಳು</item>
+    </plurals>
+    <string name="alert_details">ರೈತ: %1$s\nಹಳ್ಳಿ: %2$s\nಕೀಟನಾಶಕ: %3$s\nಸಮಯ: %4$s\nಅಪಾಯ: %5$d ಗಂಟೆ</string>
+    <string name="pesticide_with_icon">☠️ %1$s</string>
+    <string name="duration_risk">%1$d ಗಂಟೆ ಅಪಾಯ</string>
+    <string name="remaining_hours_minutes">%1$dಗಂ %2$dನಿ ಉಳಿದಿದೆ</string>
+    <string name="remaining_minutes">%1$d ನಿಮಿಷ ಉಳಿದಿದೆ</string>
+    <string name="expired">ಮುಗಿದಿದೆ</string>
+    <string name="hive_marker_snippet">%1$s • %2$d ವಸಾಹತು</string>
+    <string name="alert_marker_snippet">%1$s • ಕೀಟನಾಶಕ: %2$s</string>
+    <string name="selected_place_loading">ಆಯ್ದ ಸ್ಥಳ: ಹೆಸರು ಹುಡುಕುತ್ತಿದೆ...\n%1$s</string>
+    <string name="place_name_not_found">ಸ್ಥಳದ ಹೆಸರು ಸಿಗಲಿಲ್ಲ</string>
+    <string name="delete_hive_question">ಗೂಡು ಅಳಿಸಲೇ?</string>
+    <string name="add_new_hive">ಹೊಸ ಗೂಡು ಸೇರಿಸಿ</string>
+    <string name="enter_hive_name">ಹೆಸರು ನಮೂದಿಸಿ</string>
+    <string name="hive_added">ಗೂಡು ಸೇರಿಸಲಾಗಿದೆ! 🍯</string>
+    <string name="error_with_message">ದೋಷ: %1$s</string>
+    <string name="alert_location_title">ಎಚ್ಚರಿಕೆ ಸ್ಥಳ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="alert_location_message">ಯಾವ ಸ್ಥಳದ ಸುತ್ತ 2 ಕಿ.ಮೀ. ಎಚ್ಚರಿಕೆ ಕಳುಹಿಸಬೇಕು?</string>
+    <string name="alert_location_hint">ಸ್ಥಳ / ಹಳ್ಳಿ / ಹೊಲದ ಹೆಸರು</string>
+    <string name="use_typed_location">ಈ ಸ್ಥಳ ಬಳಸಿ</string>
+    <string name="use_current_location">ಪ್ರಸ್ತುತ ಸ್ಥಳ</string>
+    <string name="enter_alert_location">ಎಚ್ಚರಿಕೆ ಸ್ಥಳ ನಮೂದಿಸಿ</string>
+    <string name="no_hives_in_radius">ಈ ಸ್ಥಳದ 2 ಕಿ.ಮೀ. ಒಳಗೆ ಗೂಡುಗಳಿಲ್ಲ. ಎಚ್ಚರಿಕೆ ಕಳುಹಿಸಲಿಲ್ಲ.</string>
+    <string name="tap_map_to_send_alert">ನಕ್ಷೆಯಲ್ಲಿ ಎಚ್ಚರಿಕೆ ಕಳುಹಿಸಬೇಕಾದ ಸ್ಥಳವನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ</string>
+    <string name="confirm_send_alert_title">ಈ ಸ್ಥಳದಿಂದ ಎಚ್ಚರಿಕೆ ಕಳುಹಿಸಲೇ?</string>
+    <string name="confirm_send_alert_message">%1$s ಎಚ್ಚರಿಕೆ ಈ ಸ್ಥಳದ 2 ಕಿ.ಮೀ. ವ್ಯಾಪ್ತಿಗೆ ಕಳುಹಿಸಲಾಗುತ್ತದೆ.</string>
+    <string name="alert_sent_with_hive_count">%1$d ಗೂಡುಗಳಿಗೆ ಎಚ್ಚರಿಕೆ ಕಳುಹಿಸಲಾಗಿದೆ!</string>
+    <string name="only_farmer_can_send_alert">ಎಚ್ಚರಿಕೆ ಕಳುಹಿಸಲು ರೈತ ಖಾತೆ ಬೇಕು</string>
+    <string name="health_title">🍯 ಗೂಡಿನ ಆರೋಗ್ಯ</string>
+    <string name="health_subtitle">ಜೇನು ಉತ್ಪಾದನೆ ಮತ್ತು ಆರೋಗ್ಯ ದಾಖಲೆ</string>
+    <string name="select_hive">ಗೂಡು ಆಯ್ಕೆ ಮಾಡಿ</string>
+    <string name="hive_one">ಗೂಡು 1</string>
+    <string name="colonies_count">%1$d ವಸಾಹತುಗಳು</string>
+    <string name="hive_open">✅ ತೆರೆದಿದೆ</string>
+    <string name="hive_closed">🔒 ಮುಚ್ಚಿದೆ</string>
+    <string name="total_stats">ಒಟ್ಟು ಅಂಕಿಅಂಶ</string>
+    <string name="total_honey">ಒಟ್ಟು ಜೇನು</string>
+    <string name="strength_level">ಶಕ್ತಿ ಮಟ್ಟ</string>
+    <string name="health_score">ಆರೋಗ್ಯ ಅಂಕ</string>
+    <string name="honey_chart">📈 ಜೇನು ಉತ್ಪಾದನೆ ಗ್ರಾಫ್</string>
+    <string name="no_logs_yet">ಇನ್ನೂ ದಾಖಲೆ ಇಲ್ಲ</string>
+    <string name="recent_logs">📋 ಇತ್ತೀಚಿನ ದಾಖಲೆಗಳು</string>
+    <string name="no_hive_added">ಗೂಡು ಸೇರಿಸಿಲ್ಲ</string>
+    <string name="add_hive_on_map">ನಕ್ಷೆಯಲ್ಲಿ ನಿಮ್ಮ ಗೂಡು ಸೇರಿಸಿ</string>
+    <string name="add_log">ದಾಖಲೆ ಸೇರಿಸಿ</string>
+    <string name="select_hive_first">ಮೊದಲು ಗೂಡು ಆಯ್ಕೆ ಮಾಡಿ</string>
+    <string name="kg_short">ಕಿ</string>
+    <string name="strength_weak">ಕಡಿಮೆ</string>
+    <string name="strength_medium">ಮಧ್ಯಮ</string>
+    <string name="strength_strong">ಹೆಚ್ಚು</string>
+    <string name="strength_very_strong">ತುಂಬಾ ಹೆಚ್ಚು</string>
+    <string name="honey_dataset">ಜೇನು (ಕಿ.ಗ್ರಾ)</string>
+    <string name="log_saved">ದಾಖಲೆ ಉಳಿಸಲಾಗಿದೆ! 🍯</string>
+    <string name="tips_title">💡 ತುಂಬಿ-ಸ್ನೇಹಿ ಸಲಹೆಗಳು</string>
+    <string name="tips_subtitle">ತುಂಬಿ ಮತ್ತು ರೈತ ಇಬ್ಬರಿಗೂ ಒಳ್ಳೆಯದು</string>
+    <string name="tips_count">10 ಸಲಹೆಗಳು</string>
+    <string name="tips_summary">ತುಂಬಿ ರಕ್ಷಣೆಗಾಗಿ ಅನುಸರಿಸಿ</string>
+    <string name="all">ಎಲ್ಲಾ</string>
+    <string name="pesticide_category">ಕೀಟನಾಶಕ</string>
+    <string name="time_category">ಸಮಯ</string>
+    <string name="hive_care">ಗೂಡು ಆರೈಕೆ</string>
+    <string-array name="pesticide_options">
+        <item>Endosulfan (ಅಪಾಯಕಾರಿ)</item>
+        <item>Chlorpyrifos (ಅಪಾಯಕಾರಿ)</item>
+        <item>Imidacloprid (ಮಧ್ಯಮ)</item>
+        <item>Neem Oil (ಸುರಕ್ಷಿತ)</item>
+        <item>ಇತರೆ</item>
+    </string-array>
+
+    <!-- Map Screen -->
+    <string name="hive_map_title">ತುಂಬಿ ಗೂಡಿನ ನಕ್ಷೆ</string>
+    <string name="add_hive">ಗೂಡು ಸೇರಿಸಿ</string>
+    <string name="my_hives">ನನ್ನ ಗೂಡುಗಳು</string>
+    <string name="all_hives">ಎಲ್ಲಾ ಗೂಡುಗಳು</string>
+
+    <!-- Alerts Screen -->
+    <string name="spray_alert_desc">2 ಕಿ.ಮೀ. ವ್ಯಾಪ್ತಿಯಲ್ಲಿ ಸಿಂಪಡಣೆ ಎಚ್ಚರಿಕೆ</string>
+    <string name="alert_sent">ಎಚ್ಚರಿಕೆ ಕಳುಹಿಸಲಾಗಿದೆ!</string>
+    <string name="alert_received">ಹೊಸ ಎಚ್ಚರಿಕೆ!</string>
+
+    <!-- Health Screen -->
+    <string name="hive_health">ಗೂಡಿನ ಆರೋಗ್ಯ</string>
+    <string name="honey_production">ಜೇನು ಉತ್ಪಾದನೆ</string>
+    <string name="add_health_log">ಆರೋಗ್ಯ ದಾಖಲೆ ಸೇರಿಸಿ</string>
+    <string name="colony_strength">ವಸಾಹತು ಶಕ್ತಿ</string>
+    <string name="queen_status">ರಾಣಿ ಸ್ಥಿತಿ</string>
+
+    <!-- Auth -->
+    <string name="i_am_beekeeper">ನಾನು ತುಂಬಿ ಪಾಲಕ</string>
+    <string name="i_am_farmer">ನಾನು ರೈತ</string>
+    <string name="enter_phone">ಫೋನ್ ಸಂಖ್ಯೆ ನಮೂದಿಸಿ</string>
+    <string name="verify_otp">OTP ಪರಿಶೀಲಿಸಿ</string>
+    <string name="login">ಲಾಗಿನ್</string>
+    <string name="register">ನೋಂದಾಯಿಸಿ</string>
+    <string name="enter_name">ನಿಮ್ಮ ಹೆಸರು</string>
+    <string name="enter_village">ನಿಮ್ಮ ಹಳ್ಳಿ</string>
+
+    <!-- Tips -->
+    <string name="bee_friendly_tips">ತುಂಬಿ-ಸ್ನೇಹಿ ಸಲಹೆಗಳು</string>
+    <string name="safe_pesticides">ಸುರಕ್ಷಿತ ಕೀಟನಾಶಕಗಳು</string>
+    <string name="spray_timing">ಸಿಂಪಡಣೆ ಸಮಯ</string>
+    <string name="buffer_zone">ಬಫರ್ ವಲಯ</string>
+
+    <!-- Common -->
+    <string name="ok">ಸರಿ</string>
+    <string name="cancel">ರದ್ದು</string>
+    <string name="save">ಉಳಿಸಿ</string>
+    <string name="edit">ಬದಲಾಯಿಸಿ</string>
+    <string name="delete">ಅಳಿಸಿ</string>
+    <string name="loading">ಲೋಡ್ ಆಗುತ್ತಿದೆ...</string>
+    <string name="error_generic">ದೋಷ ಸಂಭವಿಸಿದೆ</string>
+    <string name="km_radius">2 ಕಿ.ಮೀ. ವ್ಯಾಸಾರ್ಧ</string>
+</resources>

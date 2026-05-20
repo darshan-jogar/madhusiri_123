@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/homeFragment"
+        android:icon="@drawable/ic_nav_home"
+        android:title="@string/nav_home" />
+
+    <item
+        android:id="@+id/mapFragment"
+        android:icon="@drawable/ic_nav_map"
+        android:title="@string/nav_map" />
+
+    <item
+        android:id="@+id/alertsFragment"
+        android:icon="@drawable/ic_nav_alert"
+        android:title="@string/nav_alerts" />
+
+    <item
+        android:id="@+id/healthFragment"
+        android:icon="@drawable/ic_nav_health"
+        android:title="@string/nav_health" />
+
+    <item
+        android:id="@+id/tipsFragment"
+        android:icon="@drawable/ic_nav_tips"
+        android:title="@string/nav_tips" />
+
+</menu>

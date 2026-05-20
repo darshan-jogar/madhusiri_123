@@ -1,0 +1,3 @@
+com.madhusiri.app.test
+style WhiteBackgroundDialogTheme
+style WhiteBackgroundTheme

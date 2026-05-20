@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Honey Colors -->
+    <color name="honey_primary">#F4A100</color>
+    <color name="honey_dark">#C47D00</color>
+    <color name="honey_light">#FFD54F</color>
+    <color name="honey_pale">#FFF8E1</color>
+    <color name="honey_deep">#E65100</color>
+
+    <!-- Nature Greens -->
+    <color name="nature_primary">#2E7D32</color>
+    <color name="nature_dark">#1B5E20</color>
+    <color name="nature_light">#66BB6A</color>
+    <color name="nature_pale">#E8F5E9</color>
+    <color name="nature_medium">#43A047</color>
+
+    <!-- Background & Surfaces -->
+    <color name="bg_primary">#FFFBF0</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_dark">#1A1A0E</color>
+
+    <!-- Alert Red -->
+    <color name="alert_red">#D32F2F</color>
+    <color name="alert_red_light">#FFCDD2</color>
+    <color name="alert_orange">#FF6F00</color>
+    <color name="alert_orange_light">#FFF3E0</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#1A1A0E</color>
+    <color name="text_secondary">#5D4037</color>
+    <color name="text_hint">#9E9E9E</color>
+    <color name="text_on_honey">#3E2000</color>
+    <color name="text_on_dark">#FFFFFF</color>
+
+    <!-- Status Colors -->
+    <color name="status_safe">#2E7D32</color>
+    <color name="status_warning">#F57C00</color>
+    <color name="status_danger">#C62828</color>
+
+    <!-- Gradient Colors -->
+    <color name="gradient_start">#FFF8DC</color>
+    <color name="gradient_mid">#FFD700</color>
+    <color name="gradient_end">#DAA520</color>
+
+    <!-- Shadow -->
+    <color name="shadow_color">#40000000</color>
+    <color name="divider_color">#E0D6C0</color>
+
+    <!-- Shimmer -->
+    <color name="shimmer_base">#E8E0C8</color>
+    <color name="shimmer_highlight">#F5F0E0</color>
+
+    <!-- Bottom Nav -->
+    <color name="bottom_nav_selected">#F4A100</color>
+    <color name="bottom_nav_unselected">#9E8A70</color>
+    <color name="bottom_nav_bg">#FFFFFF</color>
+
+    <!-- Hive Pin Colors -->
+    <color name="hive_pin_own">#F4A100</color>
+    <color name="hive_pin_others">#66BB6A</color>
+    <color name="hive_pin_alert">#D32F2F</color>
+
+    <!-- Transparent -->
+    <color name="transparent">#00000000</color>
+    <color name="semi_transparent">#80000000</color>
+    <color name="honey_transparent">#40F4A100</color>
+</resources>

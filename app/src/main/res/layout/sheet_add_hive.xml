@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bottom_sheet_bg"
+    android:padding="24dp">
+
+    <!-- Handle Bar -->
+    <View
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="20dp"
+        android:background="@drawable/sheet_handle" />
+
+    <!-- Title Row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="20dp">
+
+        <TextView
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:text="🍯"
+            android:textSize="24sp"
+            android:gravity="center"
+            android:layout_marginEnd="12dp" />
+
+        <TextView
+            android:id="@+id/tvSheetTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:fontFamily="@font/noto_sans_kannada"
+            android:text="ಹೊಸ ಗೂಡು ಸೇರಿಸಿ"
+            android:textColor="@color/text_primary"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Hive Name -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/tilHiveName"
+        style="@style/InputStyle.Honey"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:hint="ಗೂಡಿನ ಹೆಸರು (ಉದಾ: ರಾಮಣ್ಣನ ಗೂಡು 1)">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etHiveName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="text"
+            android:fontFamily="@font/noto_sans_kannada" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Colony Count -->
+    <com.google.android.material.textfield.TextInputLayout
+        style="@style/InputStyle.Honey"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:hint="ವಸಾಹತು ಸಂಖ್ಯೆ">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etColonyCount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="number"
+            android:text="1"
+            android:fontFamily="@font/noto_sans_kannada" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Info Text -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:background="@drawable/chip_honey"
+        android:fontFamily="@font/noto_sans_kannada"
+        android:padding="12dp"
+        android:text="📍 ಗೂಡಿನ ಸ್ಥಾನ ನಕ್ಷೆಯ ಮಧ್ಯ ಭಾಗದಲ್ಲಿ ಇರಿಸಲಾಗುವುದು"
+        android:textColor="@color/honey_dark"
+        android:textSize="13sp" />
+
+    <!-- Save Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSaveHive"
+        style="@style/Button.Honey"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginBottom="8dp"
+        android:fontFamily="@font/noto_sans_kannada"
+        android:text="✅ ಉಳಿಸಿ" />
+
+    <!-- Delete Button (hidden by default) -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnDeleteHive"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:fontFamily="@font/noto_sans_kannada"
+        android:text="🗑️ ಅಳಿಸಿ"
+        android:textColor="@color/alert_red"
+        app:strokeColor="@color/alert_red"
+        android:visibility="gone" />
+
+</LinearLayout>

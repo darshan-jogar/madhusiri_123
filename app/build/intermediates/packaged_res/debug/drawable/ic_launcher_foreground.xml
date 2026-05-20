@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Bee Body -->
+    <path android:fillColor="#F4A100"
+        android:pathData="M54,28 C64,28 72,38 72,50 C72,62 64,72 54,72 C44,72 36,62 36,50 C36,38 44,28 54,28 Z"/>
+    <!-- Black stripes -->
+    <path android:fillColor="#2C1810"
+        android:pathData="M38,46 C40,42 68,42 70,46 C68,50 40,50 38,46 Z"/>
+    <path android:fillColor="#2C1810"
+        android:pathData="M36,54 C38,50 70,50 72,54 C70,58 38,58 36,54 Z"/>
+    <path android:fillColor="#2C1810"
+        android:pathData="M38,62 C40,58 68,58 70,62 C68,66 40,66 38,62 Z"/>
+    <!-- Wings -->
+    <path android:fillColor="#C0E8F8" android:fillAlpha="0.85"
+        android:pathData="M38,40 C24,28 12,30 14,42 C16,52 38,50 38,50 Z"/>
+    <path android:fillColor="#C0E8F8" android:fillAlpha="0.85"
+        android:pathData="M70,40 C84,28 96,30 94,42 C92,52 70,50 70,50 Z"/>
+    <path android:fillColor="#C0E8F8" android:fillAlpha="0.65"
+        android:pathData="M40,52 C28,44 18,46 20,54 C22,62 40,58 40,58 Z"/>
+    <path android:fillColor="#C0E8F8" android:fillAlpha="0.65"
+        android:pathData="M68,52 C80,44 90,46 88,54 C86,62 68,58 68,58 Z"/>
+    <!-- Head -->
+    <path android:fillColor="#2C1810"
+        android:pathData="M54,18 C62,18 68,24 68,33 C68,42 62,46 54,46 C46,46 40,42 40,33 C40,24 46,18 54,18 Z"/>
+    <!-- Eyes -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M47,30 C47,27 51,27 51,30 C51,33 47,33 47,30 Z"/>
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M57,30 C57,27 61,27 61,30 C61,33 57,33 57,30 Z"/>
+    <path android:fillColor="#1A1A0E"
+        android:pathData="M48,30 C48,28.5 50,28.5 50,30 C50,31.5 48,31.5 48,30 Z"/>
+    <path android:fillColor="#1A1A0E"
+        android:pathData="M58,30 C58,28.5 60,28.5 60,30 C60,31.5 58,31.5 58,30 Z"/>
+    <!-- Antennae -->
+    <path android:strokeColor="#2C1810" android:strokeWidth="2"
+        android:pathData="M48,18 C43,10 38,8 32,10"/>
+    <path android:strokeColor="#2C1810" android:strokeWidth="2"
+        android:pathData="M60,18 C65,10 70,8 76,10"/>
+    <path android:fillColor="#2C1810"
+        android:pathData="M30,8 C30,6 34,6 34,8 C34,10 30,10 30,8 Z"/>
+    <path android:fillColor="#2C1810"
+        android:pathData="M74,8 C74,6 78,6 78,8 C78,10 74,10 74,8 Z"/>
+    <!-- Stinger -->
+    <path android:fillColor="#2C1810"
+        android:pathData="M51,72 L54,84 L57,72 Z"/>
+</vector>

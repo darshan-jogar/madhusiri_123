@@ -1,0 +1,426 @@
+[
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\mipmap-xxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_circle_white_alpha.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\circle_white_alpha.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_ic_warning.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\ic_warning.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_ic_tip_rain.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\ic_tip_rain.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_bg_auth_wave.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\bg_auth_wave.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\anim_pulse_alert.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\anim\\pulse_alert.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_bottom_nav_icon_tint.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\bottom_nav_icon_tint.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_ic_spray_alert.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\ic_spray_alert.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_ic_tip_notify.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\ic_tip_notify.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\layout_fragment_tips.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\layout\\fragment_tips.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_stat_card_red.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\stat_card_red.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\anim_slide_in_right.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\anim\\slide_in_right.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_ic_tip_bee_flower.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\ic_tip_bee_flower.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_ic_tip_queen.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\ic_tip_queen.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_ic_check_circle_nature.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\ic_check_circle_nature.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_ic_nav_map.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\ic_nav_map.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\layout_sheet_add_health_log.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\layout\\sheet_add_health_log.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_ic_tip_flower.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\ic_tip_flower.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\font_noto_sans_kannada_regular.ttf.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\font\\noto_sans_kannada_regular.ttf"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_splash_gradient.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\splash_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_circle_dot_honey.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\circle_dot_honey.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_chip_green.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\chip_green.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_ic_check_circle_honey.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\ic_check_circle_honey.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\anim_pulse_subtle.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\anim\\pulse_subtle.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\anim_slide_out_right.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\anim\\slide_out_right.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\mipmap-xxxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\mipmap-xxxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_bg_alerts_header.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\bg_alerts_header.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_ic_add_log.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\ic_add_log.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_ic_honeycomb_pattern.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\ic_honeycomb_pattern.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\font_noto_sans_kannada.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\font\\noto_sans_kannada.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_ic_nav_tips.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\ic_nav_tips.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_ic_bee_small.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\ic_bee_small.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_chip_honey.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\chip_honey.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_chip_orange_light.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\chip_orange_light.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\layout_item_alert.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\layout\\item_alert.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_stat_card_honey.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\stat_card_honey.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_ic_nav_home.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\ic_nav_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_circle_red_light.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\circle_red_light.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\mipmap-hdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\mipmap-hdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\anim_bee_float.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\anim\\bee_float.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\mipmap-xhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "com.madhusiri.app-merged_res-56:/layout_fragment_tips.xml.flat",
+        "source": "com.madhusiri.app-main-58:/layout/fragment_tips.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_bg_health_header.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\bg_health_header.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\layout_activity_auth.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\layout\\activity_auth.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_circle_nature.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\circle_nature.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\anim_fade_in_up_delay.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\anim\\fade_in_up_delay.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_ic_expand_more.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\ic_expand_more.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\mipmap-mdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\mipmap-mdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_bottom_nav_shadow.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\bottom_nav_shadow.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_stat_card_green.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\stat_card_green.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\navigation_nav_graph.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\navigation\\nav_graph.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_ic_alert_bee.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\ic_alert_bee.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\layout_fragment_alerts.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\layout\\fragment_alerts.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_ic_tip_shield.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\ic_tip_shield.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "com.madhusiri.app-merged_res-56:/layout_fragment_home.xml.flat",
+        "source": "com.madhusiri.app-main-58:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_ic_bee_splash.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\ic_bee_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\anim_fade_in_up.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\anim\\fade_in_up.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\mipmap-hdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_badge_rounded.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\badge_rounded.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_ic_tip_water.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\ic_tip_water.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_circle_honey.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\circle_honey.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_ic_tip_warning.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\ic_tip_warning.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_spinner_bg_honey.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\spinner_bg_honey.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\mipmap-xxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "com.madhusiri.app-merged_res-56:/layout_fragment_health.xml.flat",
+        "source": "com.madhusiri.app-main-58:/layout/fragment_health.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_chip_red.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\chip_red.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\layout_sheet_add_hive.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\layout\\sheet_add_hive.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_ic_tip_clock.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\ic_tip_clock.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_chip_green_solid.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\chip_green_solid.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\anim_slide_in_left.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\anim\\slide_in_left.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_ic_bee_notification.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\ic_bee_notification.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_ic_farmer_badge.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\ic_farmer_badge.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_legend_dot_green.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\legend_dot_green.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_ic_add_hive.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\ic_add_hive.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_ic_arrow_back_white.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\ic_arrow_back_white.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\font_noto_sans_kannada_bold.ttf.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\font\\noto_sans_kannada_bold.ttf"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_legend_dot_honey.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\legend_dot_honey.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\anim_slide_out_left.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\anim\\slide_out_left.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_ic_tip_leaf.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\ic_tip_leaf.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\mipmap-xhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\layout_fragment_map.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\layout\\fragment_map.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_ic_logout.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\ic_logout.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_ic_nav_alert.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\ic_nav_alert.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\mipmap-mdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_bg_home_header.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\bg_home_header.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_chip_red_light.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\chip_red_light.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\layout_fragment_home.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\layout_item_health_log.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\layout\\item_health_log.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\anim_shake.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\anim\\shake.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_bottom_sheet_bg.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\bottom_sheet_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_splash_background.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\splash_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_sheet_handle.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\sheet_handle.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_legend_dot_red.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\legend_dot_red.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\layout_fragment_health.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\layout\\fragment_health.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_ic_nav_health.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\ic_nav_health.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_ic_bee_safe.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\ic_bee_safe.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\layout_item_tip.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\layout\\item_tip.xml"
+    },
+    {
+        "merged": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-merged_res-56:\\drawable_bg_tips_header.xml.flat",
+        "source": "C:\\Users\\darsh\\.gradle\\daemon\\8.2\\com.madhusiri.app-main-58:\\drawable\\bg_tips_header.xml"
+    }
+]

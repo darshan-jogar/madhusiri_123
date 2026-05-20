@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bottom_sheet_bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Handle -->
+        <View
+            android:layout_width="40dp"
+            android:layout_height="4dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="20dp"
+            android:background="@drawable/sheet_handle" />
+
+        <!-- Title -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:layout_width="40dp" android:layout_height="40dp"
+                android:text="📋" android:textSize="24sp" android:gravity="center"
+                android:layout_marginEnd="12dp" />
+
+            <TextView
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:fontFamily="@font/noto_sans_kannada"
+                android:text="ಆರೋಗ್ಯ ದಾಖಲೆ ಸೇರಿಸಿ"
+                android:textColor="@color/text_primary"
+                android:textSize="20sp" android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Honey Kg -->
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/InputStyle.Honey"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:hint="ಜೇನು ಸಂಗ್ರಹ (ಕಿಲೋ)">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etHoneyKg"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:inputType="numberDecimal"
+                android:fontFamily="@font/noto_sans_kannada" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Colony Strength -->
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:fontFamily="@font/noto_sans_kannada"
+            android:text="ವಸಾಹತು ಶಕ್ತಿ" android:textColor="@color/text_secondary"
+            android:textSize="12sp" android:layout_marginBottom="6dp" />
+
+        <Spinner
+            android:id="@+id/spinnerStrength"
+            android:layout_width="match_parent" android:layout_height="48dp"
+            android:background="@drawable/spinner_bg_honey"
+            android:paddingHorizontal="12dp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Queen Present -->
+        <com.google.android.material.checkbox.MaterialCheckBox
+            android:id="@+id/cbQueenPresent"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:checked="true"
+            android:fontFamily="@font/noto_sans_kannada"
+            android:text="👑 ರಾಣಿ ತುಂಬಿ ಇದ್ದಾಳೆ"
+            android:textColor="@color/text_primary"
+            app:buttonTint="@color/honey_primary" />
+
+        <!-- Disease Observed -->
+        <com.google.android.material.checkbox.MaterialCheckBox
+            android:id="@+id/cbDisease"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:fontFamily="@font/noto_sans_kannada"
+            android:text="🦠 ರೋಗ ಕಂಡು ಬಂದಿದೆ"
+            android:textColor="@color/text_primary"
+            app:buttonTint="@color/alert_red" />
+
+        <!-- Notes -->
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/InputStyle.Honey"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:hint="ಟಿಪ್ಪಣಿ (ಐಚ್ಛಿಕ)">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etNotes"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:inputType="textMultiLine"
+                android:lines="3"
+                android:fontFamily="@font/noto_sans_kannada" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Save Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSaveLog"
+            style="@style/Button.Honey"
+            android:layout_width="match_parent" android:layout_height="56dp"
+            android:fontFamily="@font/noto_sans_kannada"
+            android:text="✅ ದಾಖಲೆ ಉಳಿಸಿ" />
+
+    </LinearLayout>
+</ScrollView>

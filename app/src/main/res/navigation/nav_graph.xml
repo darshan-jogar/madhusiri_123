@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.madhusiri.app.ui.home.HomeFragment"
+        android:label="ಮನೆ">
+        <action
+            android:id="@+id/action_home_to_map"
+            app:destination="@id/mapFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+        <action
+            android:id="@+id/action_home_to_alerts"
+            app:destination="@id/alertsFragment" />
+        <action
+            android:id="@+id/action_home_to_tips"
+            app:destination="@id/tipsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/mapFragment"
+        android:name="com.madhusiri.app.ui.map.MapFragment"
+        android:label="ನಕ್ಷೆ" />
+
+    <fragment
+        android:id="@+id/alertsFragment"
+        android:name="com.madhusiri.app.ui.alerts.AlertsFragment"
+        android:label="ಎಚ್ಚರಿಕೆ" />
+
+    <fragment
+        android:id="@+id/healthFragment"
+        android:name="com.madhusiri.app.ui.health.HealthFragment"
+        android:label="ಆರೋಗ್ಯ" />
+
+    <fragment
+        android:id="@+id/tipsFragment"
+        android:name="com.madhusiri.app.ui.tips.TipsFragment"
+        android:label="ಸಲಹೆ" />
+
+</navigation>
